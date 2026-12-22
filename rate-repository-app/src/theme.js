@@ -4,7 +4,8 @@ const theme = {
     textSecondary: '#cbd4df',
     white: 'white',
     primary: '#0366d6',
-    appBar: '#24292e'
+    appBar: '#24292e',
+    mainBackground: '#e1e4e8',
   },
   fontSizes: {
     body: 14,

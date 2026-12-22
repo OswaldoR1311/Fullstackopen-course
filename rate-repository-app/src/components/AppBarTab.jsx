@@ -1,4 +1,4 @@
-import { Pressable, StyleSheet } from "react-native"
+import { View, StyleSheet } from "react-native"
 import Text from './Text'
 
 const styles = StyleSheet.create({
@@ -9,11 +9,11 @@ const styles = StyleSheet.create({
 
 const AppBarTab = ({title}) => {
   return (
-     <Pressable style={styles.pressableStyle}>
+     <View style={styles.pressableStyle}>
         <Text fontSize={'subheading'} color={'textSecondary'} fontWeight={'bold'}>
            {title}
         </Text>
-    </Pressable>
+    </View>
   )
 }
 
